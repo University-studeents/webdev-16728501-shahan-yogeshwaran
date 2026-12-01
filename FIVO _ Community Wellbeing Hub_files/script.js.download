@@ -1,0 +1,156 @@
+
+// MOBILE NAVIGATION MENU
+
+const menuToggle = document.getElementById("menu-toggle");
+const navLinks = document.getElementById("nav-links");
+
+// OPEN AND CLOSE MENU
+
+function closeMenu() {
+    menuToggle.classList.remove("active");
+    navLinks.classList.remove("active");
+    menuToggle.setAttribute("aria-expanded", "false");
+}
+
+menuToggle.addEventListener("click", function () {
+
+    const isOpen = navLinks.classList.toggle("active");
+
+    menuToggle.classList.toggle("active", isOpen);
+
+    menuToggle.setAttribute("aria-expanded", isOpen);
+
+});
+
+// CLOSE MENU WHEN A LINK IS CLICKED
+
+navLinks.querySelectorAll("a").forEach(function (link) {
+
+    link.addEventListener("click", closeMenu);
+
+});
+
+// CLOSE MENU WHEN CLICKING OUTSIDE
+
+document.addEventListener("click", function (event) {
+
+    if (!event.target.closest("nav")) {
+        closeMenu();
+    }
+
+});
+
+// CLOSE MENU USING ESCAPE KEY
+
+document.addEventListener("keydown", function (event) {
+
+    if (event.key === "Escape" &&
+        navLinks.classList.contains("active")) {
+
+        closeMenu();
+        menuToggle.focus();
+
+    }
+
+});
+
+// RESET MENU ON DESKTOP
+
+window.addEventListener("resize", function () {
+
+    if (window.innerWidth > 1000) {
+        closeMenu();
+    }
+
+});
+
+
+// SCROLL REVEAL ANIMATION
+
+const revealElements = document.querySelectorAll(
+    ".service, .event, .news-card, " +
+    ".contact-details, .contact-message"
+);
+
+if (
+    "IntersectionObserver" in window &&
+    !window.matchMedia("(prefers-reduced-motion: reduce)").matches
+) {
+
+    const revealObserver = new IntersectionObserver(
+        function (entries) {
+
+            entries.forEach(function (entry) {
+
+                if (entry.isIntersecting) {
+
+                    entry.target.classList.add("visible");
+
+                    revealObserver.unobserve(entry.target);
+
+                }
+
+            });
+
+        },
+
+        {
+            threshold: 0.1
+        }
+
+    );
+
+    revealElements.forEach(function (element) {
+
+        element.classList.add("reveal");
+
+        revealObserver.observe(element);
+
+        element.addEventListener("focusin", function () {
+            element.classList.add("visible");
+        });
+
+    });
+
+}
+
+// INTERACTIVE 3D HERO BUILDING
+
+const heroContainer = document.querySelector(".hero-image");
+
+const heroBuilding = document.querySelector(".hero-image img");
+
+if (heroContainer && heroBuilding) {
+
+    heroContainer.addEventListener("pointermove", function (event) {
+
+        if (
+            event.pointerType === "touch" ||
+            window.matchMedia("(prefers-reduced-motion: reduce)").matches
+        ) {
+            return;
+        }
+
+        const rect = heroContainer.getBoundingClientRect();
+
+        const x = event.clientX - rect.left;
+        const y = event.clientY - rect.top;
+
+        const rotateX = ((y / rect.height) - 0.5) * -20;
+        const rotateY = ((x / rect.width) - 0.5) * 20;
+
+        heroBuilding.style.transform =
+            `rotateX(${rotateX}deg)
+             rotateY(${rotateY}deg)
+             scale(1.03)`;
+
+    });
+
+    heroContainer.addEventListener("pointerleave", function () {
+
+        heroBuilding.style.transform =
+            "rotateX(0deg) rotateY(0deg) scale(1)";
+
+    });
+
+}
