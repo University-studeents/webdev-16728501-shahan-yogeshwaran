@@ -1,0 +1,638 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FIVO | Community Wellbeing Hub</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+    <link rel="stylesheet" href="./STYLE.CSS">
+<script type="module"
+    src="https://ajax.googleapis.com/ajax/libs/model-viewer/4.0.0/model-viewer.min.js">
+</script>
+
+</head>
+<body>
+
+
+<nav>
+
+    <img src="FIVO Community Wellbeing Logo.png" alt="FIVO Logo">
+
+    <!-- MOBILE MENU BUTTON -->
+
+    <button class="menu-toggle" id="menu-toggle"
+            type="button"
+            aria-label="Toggle navigation menu"
+            aria-expanded="false"
+            aria-controls="nav-links">
+
+        <span></span>
+        <span></span>
+        <span></span>
+
+    </button>
+
+    <!-- NAVIGATION LINKS -->
+
+    <div class="nav-links" id="nav-links">
+
+<a href="#home">
+        <i class="fa-solid fa-house" aria-hidden="true"></i> Home
+    </a>
+
+    <a href="services.html">
+        <i class="fa-solid fa-heart-pulse" aria-hidden="true"></i> Services
+    </a>
+
+    <a href="events.html">
+        <i class="fa-solid fa-calendar-days" aria-hidden="true"></i> Events
+    </a>
+
+    <a href="community.html">
+        <i class="fa-solid fa-users" aria-hidden="true"></i> Community
+    </a>
+
+    <a href="contact.html">
+        <i class="fa-solid fa-envelope" aria-hidden="true"></i> Contact
+    </a>
+
+    <a href="buy-n-sell/index.html">
+        <i class="fa-solid fa-bag-shopping" aria-hidden="true"></i> Buy N Sell
+    </a>
+
+    </div>
+
+</nav>
+
+<main>
+
+<!-- HERO SECTION -->
+
+<div class="hero" id="home">
+
+    <div class="hero-text">
+
+        <h1>A Healthier, Happier Community Together</h1>
+
+        <p>
+            Discover local wellbeing services, community
+            activities and support to live a healthier
+            and happier life.
+        </p>
+
+        <div class="hero-buttons">
+
+            <a href="#services">Explore Services</a>
+
+            <a href="#events">Book an Event</a>
+
+        </div>
+
+    </div>
+
+<div class="hero-image">
+
+    <model-viewer
+        src="fivobuiliding.glb"
+        alt="3D model of FIVO Community Wellbeing Hub"
+        poster="fc.png"
+        camera-controls
+        auto-rotate
+        auto-rotate-delay="3000"
+        rotation-per-second="25deg"
+        camera-orbit="0deg 90deg 90%"
+        shadow-intensity="1.5"
+        shadow-softness="0.8"
+        exposure="1.2"
+        environment-image="neutral"
+        class="fivo-model">
+    </model-viewer>
+
+</div>
+
+</div>
+
+
+    <!-- SERVICES -->
+
+    <div class="services" id="services">
+
+        <h2>Explore Our Services</h2>
+
+        <p>
+            Discover services designed to support your
+            health, happiness and wellbeing.
+        </p>
+
+        <div class="service-box">
+
+            <div class="service">
+                <img src="fment.png" alt="Mental health support">
+
+                <h3>Mental Health & Wellbeing</h3>
+
+                <p>
+                    Access mental health support, counselling
+                    and wellbeing activities.
+                </p>
+
+                <a href="services.html">Learn More</a>
+            </div>
+
+            <div class="service">
+                <img src="factivity.png" alt="Physical activities">
+
+                <h3>Physical Activities</h3>
+
+                <p>
+                    Stay active through fitness sessions,
+                    exercise and outdoor activities.
+                </p>
+
+                <a href="services.html">Learn More</a>
+            </div>
+
+            <div class="service">
+                <img src="fs.png" alt="Family support">
+
+                <h3>Family Support</h3>
+
+                <p>
+                    Discover support services and activities
+                    for children, parents and families.
+                </p>
+
+                <a href="services.html">Learn More</a>
+            </div>
+
+            <div class="service">
+                <img src="fcom.png" alt="Community activities">
+
+                <h3>Social Connection</h3>
+
+                <p>
+                    Meet new people, build friendships
+                    and connect with your community.
+                </p>
+
+                <a href="services.html">Learn More</a>
+            </div>
+
+        </div>
+
+        <div class="view-all-services">
+        <a href="services.html">View All Services</a>
+    </div>
+
+    </div>
+
+
+    <!-- UPCOMING EVENTS -->
+
+    <div class="events" id="events">
+
+        <h2>Upcoming Community Events</h2>
+
+        <p>
+            Connect, participate and grow together.
+        </p>
+
+        <div class="event-box">
+
+            <div class="event">
+
+                <h3>Mindfulness &amp; Relaxation Workshop</h3>
+
+                <div class="event-date">
+                <span>12</span>
+                <small>DEC 2026</small>
+            </div>
+
+                <p>10:00 AM - 11:00 AM</p>
+
+                <p>
+                    Relax your mind and improve your
+                    wellbeing through guided activities.
+                </p>
+
+                <a href="booking.html?event=mindfulness">
+                    Book Now
+                </a>
+
+            </div>
+
+            <div class="event">
+
+                <h3>Community Fitness Session</h3>
+
+                <div class="event-date">
+                <span>13</span>
+                <small>DEC 2026</small>
+        </div>
+
+                <p>09:00 AM - 10:00 AM</p>
+
+                <p>
+                    Stay active, meet new people and
+                    enjoy group fitness activities.
+                </p>
+
+                <a href="booking.html?event=fitness">
+                    Book Now
+                </a>
+
+            </div>
+
+            <div class="event">
+
+                <h3>Family Fun Day</h3>
+
+                <div class="event-date">
+                <span>19</span>
+                <small>DEC 2026</small>
+            </div>
+
+                <p>11:00 AM - 02:00 PM</p>
+
+                <p>
+                    Enjoy exciting activities and spend
+                    quality time with your family.
+                </p>
+
+                <a href="booking.html?event=family">
+                    Book Now
+                </a>
+
+            </div>
+
+        </div>
+
+        <div class="view-all-events">
+        <a href="events.html">View All Events</a>
+    </div>
+
+    </div>
+
+    
+    <!-- COMMUNITY NEWS -->
+
+    <div class="news" id="community">
+
+        <h2>Community News &amp; Success Stories</h2>
+
+        <p>
+            Discover inspiring stories and the positive
+            difference we can make together.
+        </p>
+
+        <div class="news-box">
+
+            <div class="news-card">
+
+
+                <img src="fcg.png"
+                     alt="Community volunteers planting a tree">
+
+                <span class="news-category">Community</span>
+
+                <h3>Community Garden Initiative</h3>
+
+                <p>
+                    Bringing local people together to create
+                    a greener and healthier community.
+                </p>
+
+                <a href="community.html">Read More</a>
+
+            </div>
+
+            <div class="news-card">
+
+                <img src="ffday.png"
+                     alt="People participating in fitness activities">
+                
+                <span class="news-category">Health &amp; Fitness</span>
+
+                <h3>Building a Healthier Community</h3>
+
+                <p>
+                    Encouraging people to stay active,
+                    build confidence and improve their wellbeing.
+                </p>
+
+                <a href="community.html">Read More</a>
+
+            </div>
+
+            <div class="news-card">
+
+                <img src="fff.png"
+                     alt="Family enjoying activities together">
+
+                <span class="news-category">Family Support</span>
+
+                <h3>Supporting Local Families</h3>
+
+                <p>
+                    Creating a welcoming environment where
+                    families can connect, learn and grow together.
+                </p>
+
+                <a href="community.html">Read More</a>
+
+            </div>
+
+        </div>
+
+        <div class="view-all-news">
+    <a href="community.html">View All Stories</a>
+</div>
+
+    </div>
+
+
+    <!-- CONTACT AND SUPPORT -->
+
+    <div class="contact" id="contact">
+
+        <h2>We Are Here to Help</h2>
+
+        <p>
+            Have a question or need support?
+            Our team is here to help you.
+        </p>
+
+        <div class="contact-box">
+
+            <div class="contact-details">
+
+    <h3>Get in Touch</h3>
+
+    <p>
+        <i class="fa-solid fa-envelope" aria-hidden="true"></i>
+        Email: info@fivo.uk
+    </p>
+
+    <p>
+        <i class="fa-solid fa-location-dot" aria-hidden="true"></i>
+        Location: London, United Kingdom
+    </p>
+
+    <h3>
+        <i class="fa-regular fa-clock" aria-hidden="true"></i>
+        Opening Hours
+    </h3>
+
+    <p>Monday - Friday: 9 AM - 6 PM</p>
+
+    <p>Saturday: 10 AM - 4 PM</p>
+
+    <p>Sunday: Closed</p>
+
+            </div>
+
+            <div class="contact-message">
+
+                <h3>How Can We Help You?</h3>
+
+                <p>
+                    Whether you need wellbeing support,
+                    information about our services or help
+                    with event registration, feel free
+                    to contact us.
+                </p>
+
+                <a href="contact.html">Contact Us</a>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    </main>
+
+    <!-- FOOTER -->
+
+    <footer>
+
+        <div class="footer-box">
+
+            <div class="footer-about">
+
+                <img src="FIVO Community Wellbeing Logo.png"
+                     alt="FIVO Community Wellbeing Hub Logo">
+
+                <p>
+                    Building a healthier, happier and more
+                    connected community together.
+                </p>
+
+                <div class="social-links">
+
+    <a href="https://www.facebook.com/"
+       aria-label="Facebook">
+        <i class="fa-brands fa-facebook-f" aria-hidden="true"></i>
+    </a>
+
+    <a href="https://www.instagram.com/"
+       aria-label="Instagram">
+        <i class="fa-brands fa-instagram" aria-hidden="true"></i>
+    </a>
+
+    <a href="https://www.linkedin.com/"
+       aria-label="LinkedIn">
+        <i class="fa-brands fa-linkedin-in" aria-hidden="true"></i>
+    </a>
+
+    <a href="https://www.youtube.com/"
+       aria-label="YouTube">
+        <i class="fa-brands fa-youtube" aria-hidden="true"></i>
+    </a>
+
+                </div>
+
+            </div>
+
+            <div class="footer-links">
+
+                <h3>Quick Links</h3>
+
+                <ul>
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#services">Our Services</a></li>
+                    <li><a href="#events">Upcoming Events</a></li>
+                    <li><a href="#community">Community</a></li>
+                    <li><a href="#contact">Contact Us</a></li>
+                    <li><a href="buy-n-sell/index.html">FIVO Buy N Sell</a></li>
+                </ul>
+
+            </div>
+
+            <div class="footer-services">
+
+                <h3>Our Services</h3>
+
+                <ul>
+                    <li><a href="services.html#mental-health">Mental Health &amp; Wellbeing</a></li>
+                    <li><a href="services.html#fitness">Physical Activities</a></li>
+                    <li><a href="services.html#family">Family Support</a></li>
+                    <li><a href="services.html#social">Social Connection</a></li>
+                </ul>
+
+            </div>
+
+            <div class="footer-contact">
+
+                <h3>Contact Us</h3>
+
+                <p>London, United Kingdom</p>
+
+                <p>Email: info@fivo.uk</p>
+
+                <p>Monday - Friday: 9 AM - 6 PM</p>
+
+            </div>
+
+        </div>
+
+        <div class="footer-bottom">
+
+            <p>
+                &copy; 2026 FIVO Community Wellbeing Hub.
+                All rights reserved.
+            </p>
+
+            <a href="privacy.html">Privacy Policy</a>
+            <a href="terms.html">Terms &amp; Conditions</a>
+            <a href="accessibility.html">Accessibility</a>
+
+        </div>
+
+    </footer>
+
+
+<!-- BACKGROUND MUSIC -->
+
+<audio id="background-music" loop preload="auto">
+    <source src="./fivo-music.mp3" type="audio/mpeg">
+</audio>
+
+<button id="music-toggle" class="music-toggle"
+        aria-label="Play background music">
+    <i class="fas fa-music"></i>
+</button>
+
+<!-- FIVO CHATBOT -->
+
+<button id="chatbot-toggle" class="chatbot-toggle"
+        aria-label="Open FIVO Assistant"
+        aria-controls="chatbot-window"
+        aria-expanded="false">
+
+    <i class="fas fa-robot"></i>
+
+</button>
+
+<section id="chatbot-window" class="chatbot-window"
+         aria-label="FIVO Assistant" hidden>
+
+    <!-- CHATBOT HEADER -->
+
+    <div class="chatbot-header">
+
+        <div class="chatbot-profile">
+
+            <div class="chatbot-avatar">
+                <i class="fas fa-robot"></i>
+            </div>
+
+            <div class="chatbot-title">
+                <h3>FIVO Assistant</h3>
+                <span>Your Wellbeing Companion</span>
+            </div>
+
+        </div>
+
+        <button id="chatbot-close" class="chatbot-close"
+                aria-label="Close chatbot">
+
+            <i class="fas fa-times"></i>
+
+        </button>
+
+    </div>
+
+    <!-- CHATBOT MESSAGES -->
+
+    <div id="chatbot-messages" class="chatbot-messages"
+         role="log" aria-live="polite">
+
+        <div class="bot-message">
+
+            <p>Hello! 👋 Welcome to FIVO.</p>
+
+            <p>I'm your virtual wellbeing assistant.
+                How can I help you today?</p>
+
+        </div>
+
+    </div>
+
+    <!-- SUGGESTED QUESTIONS -->
+
+    <div class="chatbot-suggestions">
+
+        <button type="button" class="chatbot-question">
+            Explore services
+        </button>
+
+        <button type="button" class="chatbot-question">
+            Upcoming events
+        </button>
+
+        <button type="button" class="chatbot-question">
+            Book an event
+        </button>
+
+        <button type="button" class="chatbot-question">
+            Contact support
+        </button>
+
+    </div>
+
+    <!-- CHATBOT INPUT -->
+
+    <form id="chatbot-form" class="chatbot-form">
+
+        <input type="text" id="chatbot-input"
+               placeholder="Type your message..."
+               aria-label="Your message"
+               autocomplete="off"
+               maxlength="300"
+               required>
+
+        <button type="submit" aria-label="Send message">
+
+            <i class="fas fa-paper-plane"></i>
+
+        </button>
+
+    </form>
+
+    <div class="chatbot-footer">
+
+        <p>Powered by FIVO Virtual Assistant</p>
+
+    </div>
+
+</section>
+
+<script src="./script.js"></script>
+
+</body>
+</html>
+
+</body>
+</html>

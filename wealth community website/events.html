@@ -1,0 +1,701 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Our Events | FIVO Community Wellbeing Hub</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+    <link rel="stylesheet" href="./STYLE.CSS">
+<script type="module"
+    src="https://ajax.googleapis.com/ajax/libs/model-viewer/4.0.0/model-viewer.min.js">
+</script>
+
+</head>
+<body>
+
+
+<nav>
+
+    <img src="FIVO Community Wellbeing Logo.png" alt="FIVO Logo">
+
+    <!-- MOBILE MENU BUTTON -->
+
+    <button class="menu-toggle" id="menu-toggle"
+            type="button"
+            aria-label="Toggle navigation menu"
+            aria-expanded="false"
+            aria-controls="nav-links">
+
+        <span></span>
+        <span></span>
+        <span></span>
+
+    </button>
+
+    <!-- NAVIGATION LINKS -->
+
+    <div class="nav-links" id="nav-links">
+
+<a href="WC.HTML">
+        <i class="fa-solid fa-house" aria-hidden="true"></i> Home
+    </a>
+
+    <a href="services.html">
+        <i class="fa-solid fa-heart-pulse" aria-hidden="true"></i> Services
+    </a>
+
+    <a href="events.html">
+        <i class="fa-solid fa-calendar-days" aria-hidden="true"></i> Events
+    </a>
+
+    <a href="community.html">
+        <i class="fa-solid fa-users" aria-hidden="true"></i> Community
+    </a>
+
+    <a href="contact.html">
+        <i class="fa-solid fa-envelope" aria-hidden="true"></i> Contact
+    </a>
+
+    <a href="buy-n-sell/index.html">
+        <i class="fa-solid fa-bag-shopping" aria-hidden="true"></i> Buy N Sell
+    </a>
+
+    </div>
+
+</nav>
+
+
+<!-- EVENTS PAGE -->
+
+<main>
+
+    <!-- EVENT HERO SECTION -->
+
+    <section class="event-hero" id="events">
+
+        <h1>Discover Our Community Events</h1>
+
+        <p>
+            Connect with your community, discover new experiences
+            and take a step towards better wellbeing.
+        </p>
+
+        <div class="event-search">
+
+            <i class="fa-solid fa-magnifying-glass"
+               aria-hidden="true"></i>
+
+            <input type="search"
+                   id="event-search"
+                   placeholder="Search for an event..."
+                   aria-label="Search community events">
+
+        </div>
+
+    </section>
+
+
+    <!-- EVENT CALENDAR SECTION -->
+
+    <section class="event-calendar-section">
+
+        <h2>Community Events Calendar</h2>
+
+        <p>Explore upcoming activities and select an event date.</p>
+
+        <div class="event-calendar">
+
+            <!-- CALENDAR HEADER -->
+
+            <div class="calendar-header">
+
+                <button type="button"
+                        id="previous-month"
+                        aria-label="Previous month">
+
+                    <i class="fa-solid fa-chevron-left"
+                       aria-hidden="true"></i>
+
+                </button>
+
+                <h3 id="calendar-month" aria-live="polite">
+                    December 2026
+                </h3>
+
+                <button type="button"
+                        id="next-month"
+                        aria-label="Next month">
+
+                    <i class="fa-solid fa-chevron-right"
+                       aria-hidden="true"></i>
+
+                </button>
+
+            </div>
+
+
+            <!-- CALENDAR WEEKDAYS -->
+
+            <div class="calendar-weekdays">
+
+                <span>Mon</span>
+                <span>Tue</span>
+                <span>Wed</span>
+                <span>Thu</span>
+                <span>Fri</span>
+                <span>Sat</span>
+                <span>Sun</span>
+
+            </div>
+
+
+            <!-- CALENDAR DATES -->
+
+            <div class="calendar-days" id="calendar-days"></div>
+
+
+            <!-- CALENDAR INFORMATION -->
+
+            <div class="calendar-information">
+
+                <span class="calendar-event-dot"></span>
+
+                <p>Available Events</p>
+
+                <button type="button" id="clear-event-date">
+                    Show All Dates
+                </button>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- UPCOMING EVENTS SECTION -->
+
+    <section class="event-directory" id="upcoming-events">
+
+        <h2>Upcoming Community Events</h2>
+
+        <p>
+            Find activities that match your interests
+            and book your place today.
+        </p>
+
+
+        <!-- EVENT FILTERS -->
+
+        <div class="event-filters"
+             role="group"
+             aria-label="Event categories">
+
+            <button type="button"
+                    class="event-filter active"
+                    data-category="all"
+                    aria-pressed="true">
+
+                All Events
+
+            </button>
+
+            <button type="button"
+                    class="event-filter"
+                    data-category="mental"
+                    aria-pressed="false">
+
+                Mental Health
+
+            </button>
+
+            <button type="button"
+                    class="event-filter"
+                    data-category="fitness"
+                    aria-pressed="false">
+
+                Physical Activities
+
+            </button>
+
+            <button type="button"
+                    class="event-filter"
+                    data-category="family"
+                    aria-pressed="false">
+
+                Family Activities
+
+            </button>
+
+            <button type="button"
+                    class="event-filter"
+                    data-category="social"
+                    aria-pressed="false">
+
+                Community Events
+
+            </button>
+
+        </div>
+
+
+        <!-- EVENT RESULTS -->
+
+        <p id="event-results" role="status">
+            Showing 6 events
+        </p>
+
+
+        <!-- EVENT CARDS -->
+
+        <div class="event-directory-box">
+
+
+            <!-- MINDFULNESS EVENT -->
+
+            <article class="event-item"
+                     data-category="mental"
+                     data-date="2026-12-12">
+
+                <img src="Serene Indoor Meditation Sanctuary-1.png"
+                     alt="Mindfulness and relaxation session">
+
+                <div class="event-information">
+
+                    <span class="event-category">Mental Health</span>
+
+                    <h3>Mindfulness &amp; Relaxation Workshop</h3>
+
+                    <p>
+                        Take time for yourself and learn practical
+                        techniques to manage stress and relax your mind.
+                    </p>
+
+                    <div class="event-details">
+
+                        <p>
+                            <i class="fa-regular fa-calendar"></i>
+                            Saturday, 12 December 2026
+                        </p>
+
+                        <p>
+                            <i class="fa-regular fa-clock"></i>
+                            10:00 AM - 11:00 AM
+                        </p>
+
+                        <p>
+                            <i class="fa-solid fa-location-dot"></i>
+                            FIVO Wellbeing Room
+                        </p>
+
+                    </div>
+
+                    <a href="booking.html?event=mindfulness">
+                        Book Now
+                    </a>
+
+                </div>
+
+            </article>
+
+
+            <!-- FITNESS EVENT -->
+
+            <article class="event-item"
+                     data-category="fitness"
+                     data-date="2026-12-13">
+
+                <img src="factivity.png"
+                     alt="Community group fitness session">
+
+                <div class="event-information">
+
+                    <span class="event-category">Physical Activities</span>
+
+                    <h3>Community Fitness Session</h3>
+
+                    <p>
+                        Stay active and improve your wellbeing
+                        through enjoyable group fitness activities.
+                    </p>
+
+                    <div class="event-details">
+
+                        <p>
+                            <i class="fa-regular fa-calendar"></i>
+                            Sunday, 13 December 2026
+                        </p>
+
+                        <p>
+                            <i class="fa-regular fa-clock"></i>
+                            9:00 AM - 10:00 AM
+                        </p>
+
+                        <p>
+                            <i class="fa-solid fa-location-dot"></i>
+                            FIVO Activity Hall
+                        </p>
+
+                    </div>
+
+                    <a href="booking.html?event=fitness">
+                        Book Now
+                    </a>
+
+                </div>
+
+            </article>
+
+
+            <!-- WALKING EVENT -->
+
+            <article class="event-item"
+                     data-category="fitness"
+                     data-date="2026-12-16">
+
+                <img src="Friends Walking Through the Park.png"
+                     alt="Community members walking in a park">
+
+                <div class="event-information">
+
+                    <span class="event-category">Physical Activities</span>
+
+                    <h3>Community Walking Group</h3>
+
+                    <p>
+                        Enjoy a relaxing outdoor walk while
+                        meeting new people in your community.
+                    </p>
+
+                    <div class="event-details">
+
+                        <p>
+                            <i class="fa-regular fa-calendar"></i>
+                            Wednesday, 16 December 2026
+                        </p>
+
+                        <p>
+                            <i class="fa-regular fa-clock"></i>
+                            10:00 AM - 11:30 AM
+                        </p>
+
+                        <p>
+                            <i class="fa-solid fa-location-dot"></i>
+                            Community Park
+                        </p>
+
+                    </div>
+
+                    <a href="booking.html?event=walking">
+                        Book Now
+                    </a>
+
+                </div>
+
+            </article>
+
+
+            <!-- FAMILY EVENT -->
+
+            <article class="event-item"
+                     data-category="family"
+                     data-date="2026-12-19">
+
+                <img src="fff.png"
+                     alt="Families enjoying community activities">
+
+                <div class="event-information">
+
+                    <span class="event-category">Family Activities</span>
+
+                    <h3>Family Fun Day</h3>
+
+                    <p>
+                        Enjoy creative activities, games and
+                        meaningful experiences with your family.
+                    </p>
+
+                    <div class="event-details">
+
+                        <p>
+                            <i class="fa-regular fa-calendar"></i>
+                            Saturday, 19 December 2026
+                        </p>
+
+                        <p>
+                            <i class="fa-regular fa-clock"></i>
+                            11:00 AM - 2:00 PM
+                        </p>
+
+                        <p>
+                            <i class="fa-solid fa-location-dot"></i>
+                            FIVO Community Hall
+                        </p>
+
+                    </div>
+
+                    <a href="booking.html?event=family">
+                        Book Now
+                    </a>
+
+                </div>
+
+            </article>
+
+
+            <!-- SOCIAL EVENT -->
+
+            <article class="event-item"
+                     data-category="social"
+                     data-date="2026-12-20">
+
+                <img src="Warm Community Gathering with Green Mugs-3.png"
+                     alt="Community members socialising together">
+
+                <div class="event-information">
+
+                    <span class="event-category">Community Events</span>
+
+                    <h3>Community Coffee Morning</h3>
+
+                    <p>
+                        Meet new people, enjoy a friendly conversation
+                        and build meaningful community connections.
+                    </p>
+
+                    <div class="event-details">
+
+                        <p>
+                            <i class="fa-regular fa-calendar"></i>
+                            Sunday, 20 December 2026
+                        </p>
+
+                        <p>
+                            <i class="fa-regular fa-clock"></i>
+                            10:00 AM - 12:00 PM
+                        </p>
+
+                        <p>
+                            <i class="fa-solid fa-location-dot"></i>
+                            FIVO Community Lounge
+                        </p>
+
+                    </div>
+
+                    <a href="booking.html?event=social">
+                        Book Now
+                    </a>
+
+                </div>
+
+            </article>
+
+
+            <!-- GARDENING EVENT -->
+
+            <article class="event-item"
+                     data-category="social"
+                     data-date="2026-12-22">
+
+                <img src="fcg.png"
+                     alt="Community gardening activities">
+
+                <div class="event-information">
+
+                    <span class="event-category">Community Events</span>
+
+                    <h3>Community Gardening Day</h3>
+
+                    <p>
+                        Connect with nature, learn gardening skills
+                        and contribute to a greener community.
+                    </p>
+
+                    <div class="event-details">
+
+                        <p>
+                            <i class="fa-regular fa-calendar"></i>
+                            Tuesday, 22 December 2026
+                        </p>
+
+                        <p>
+                            <i class="fa-regular fa-clock"></i>
+                            10:00 AM - 12:00 PM
+                        </p>
+
+                        <p>
+                            <i class="fa-solid fa-location-dot"></i>
+                            FIVO Community Garden
+                        </p>
+
+                    </div>
+
+                    <a href="booking.html?event=gardening">
+                        Book Now
+                    </a>
+
+                </div>
+
+            </article>
+
+        </div>
+
+
+        <!-- NO EVENT RESULTS -->
+
+        <div class="no-events" id="no-events" hidden>
+
+            <i class="fa-regular fa-calendar-xmark"
+               aria-hidden="true"></i>
+
+            <h3>No Events Found</h3>
+
+            <p>
+                Try another search, category or event date.
+            </p>
+
+            <button type="button" id="reset-events">
+                View All Events
+            </button>
+
+        </div>
+
+    </section>
+
+
+    <!-- EVENT SUPPORT SECTION -->
+
+    <section class="event-support">
+
+        <i class="fa-solid fa-calendar-check"
+           aria-hidden="true"></i>
+
+        <h2>Be Part of Our Community</h2>
+
+        <p>
+            Discover new opportunities, meet new people
+            and make your wellbeing a priority.
+        </p>
+
+        <a href="contact.html">Contact Us</a>
+
+    </section>
+
+</main>
+
+
+    <!-- FOOTER -->
+
+    <footer>
+
+        <div class="footer-box">
+
+            <div class="footer-about">
+
+                <img src="FIVO Community Wellbeing Logo.png"
+                     alt="FIVO Community Wellbeing Hub Logo">
+
+                <p>
+                    Building a healthier, happier and more
+                    connected community together.
+                </p>
+
+                <div class="social-links">
+
+    <a href="https://www.facebook.com/"
+       aria-label="Facebook">
+        <i class="fa-brands fa-facebook-f" aria-hidden="true"></i>
+    </a>
+
+    <a href="https://www.instagram.com/"
+       aria-label="Instagram">
+        <i class="fa-brands fa-instagram" aria-hidden="true"></i>
+    </a>
+
+    <a href="https://www.linkedin.com/"
+       aria-label="LinkedIn">
+        <i class="fa-brands fa-linkedin-in" aria-hidden="true"></i>
+    </a>
+
+    <a href="https://www.youtube.com/"
+       aria-label="YouTube">
+        <i class="fa-brands fa-youtube" aria-hidden="true"></i>
+    </a>
+
+                </div>
+
+            </div>
+
+            <div class="footer-links">
+
+                <h3>Quick Links</h3>
+
+                <ul>
+            <li><a href="WC.HTML">Home</a></li>
+            <li><a href="services.html">Our Services</a></li>
+            <li><a href="events.html">Upcoming Events</a></li>
+            <li><a href="community.html">Community</a></li>
+            <li><a href="contact.html">Contact Us</a></li>
+            <li><a href="buy-n-sell/index.html">FIVO Buy N Sell</a></li>
+                </ul>
+
+            </div>
+
+            <div class="footer-services">
+
+                <h3>Our Services</h3>
+
+                <ul>
+                    <li><a href="services.html#mental-health">Mental Health &amp; Wellbeing</a></li>
+                    <li><a href="services.html#fitness">Physical Activities</a></li>
+                    <li><a href="services.html#family">Family Support</a></li>
+                    <li><a href="services.html#social">Social Connection</a></li>
+                </ul>
+
+            </div>
+
+            <div class="footer-contact">
+
+                <h3>Contact Us</h3>
+
+                <p>London, United Kingdom</p>
+
+                <p>Email: info@fivo.uk</p>
+
+                <p>Monday - Friday: 9 AM - 6 PM</p>
+
+            </div>
+
+        </div>
+
+        <div class="footer-bottom">
+
+            <p>
+                &copy; 2026 FIVO Community Wellbeing Hub.
+                All rights reserved.
+            </p>
+
+            <a href="privacy.html">Privacy Policy</a>
+            <a href="terms.html">Terms &amp; Conditions</a>
+            <a href="accessibility.html">Accessibility</a>
+
+        </div>
+
+    </footer>
+
+<!-- BACKGROUND MUSIC -->
+
+<audio id="background-music" loop preload="auto">
+    <source src="./fivo-music.mp3" type="audio/mpeg">
+</audio>
+
+<button id="music-toggle" class="music-toggle"
+        aria-label="Play background music">
+    <i class="fas fa-music"></i>
+</button>
+
+<script src="./script.js"></script>
+
+</body>
+</html>
