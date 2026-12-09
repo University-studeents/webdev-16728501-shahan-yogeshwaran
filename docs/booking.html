@@ -1,0 +1,571 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Book an event | FIVO Community Wellbeing Hub</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+    <link rel="stylesheet" href="./STYLE.CSS">
+<script type="module"
+    src="https://ajax.googleapis.com/ajax/libs/model-viewer/4.0.0/model-viewer.min.js">
+</script>
+
+</head>
+<body class="booking-page">
+
+
+<nav>
+
+    <img src="FIVO Community Wellbeing Logo.png" alt="FIVO Logo">
+
+    <!-- MOBILE MENU BUTTON -->
+
+    <button class="menu-toggle" id="menu-toggle"
+            type="button"
+            aria-label="Toggle navigation menu"
+            aria-expanded="false"
+            aria-controls="nav-links">
+
+        <span></span>
+        <span></span>
+        <span></span>
+
+    </button>
+
+    <!-- NAVIGATION LINKS -->
+
+    <div class="nav-links" id="nav-links">
+
+<a href="WC.HTML">
+        <i class="fa-solid fa-house" aria-hidden="true"></i> Home
+    </a>
+
+    <a href="services.html">
+        <i class="fa-solid fa-heart-pulse" aria-hidden="true"></i> Services
+    </a>
+
+    <a href="events.html">
+        <i class="fa-solid fa-calendar-days" aria-hidden="true"></i> Events
+    </a>
+
+    <a href="community.html">
+        <i class="fa-solid fa-users" aria-hidden="true"></i> Community
+    </a>
+
+    <a href="contact.html">
+        <i class="fa-solid fa-envelope" aria-hidden="true"></i> Contact
+    </a>
+
+    <a href="marketplace.html">
+        <i class="fa-solid fa-bag-shopping" aria-hidden="true"></i> Buy N Sell
+    </a>
+
+    </div>
+
+</nav>
+
+
+
+<!-- BOOKING PAGE -->
+
+<main>
+
+    <!-- BOOKING HERO SECTION -->
+
+    <section class="booking-hero">
+
+        <h1>Book Your Wellbeing Experience</h1>
+
+        <p>
+            Take the next step towards a healthier,
+            happier and more connected life.
+        </p>
+
+    </section>
+
+
+    <!-- BOOKING SECTION -->
+
+    <section class="booking-section">
+
+        <div class="booking-container">
+
+
+            <!-- BOOKING FORM -->
+
+            <div class="booking-form-box">
+
+                <h2>Event Registration</h2>
+
+                <p>
+                    Complete the details below to book your place.
+                    Fields marked with * are required.
+                </p>
+
+                <form id="booking-form">
+
+
+                    <!-- EVENT SELECTION -->
+
+                    <div class="booking-field">
+
+                        <label for="booking-event">
+                            Select Event *
+                        </label>
+
+                        <select id="booking-event" required>
+
+                            <option value="">
+                                Choose an event
+                            </option>
+
+                            <option value="mindfulness">
+                                Mindfulness &amp; Relaxation Workshop
+                            </option>
+
+                            <option value="fitness">
+                                Community Fitness Session
+                            </option>
+
+                            <option value="walking">
+                                Community Walking Group
+                            </option>
+
+                            <option value="family">
+                                Family Fun Day
+                            </option>
+
+                            <option value="social">
+                                Community Coffee Morning
+                            </option>
+
+                            <option value="gardening">
+                                Community Gardening Day
+                            </option>
+
+                        </select>
+
+                    </div>
+
+
+                    <!-- PERSONAL INFORMATION -->
+
+                    <h3>Personal Information</h3>
+
+                    <div class="booking-field">
+
+                        <label for="booking-name">
+                            Full Name *
+                        </label>
+
+                        <input type="text"
+                               id="booking-name"
+                               placeholder="Enter your full name"
+                               autocomplete="name"
+                               required>
+
+                    </div>
+
+
+                    <div class="booking-field">
+
+                        <label for="booking-email">
+                            Email Address *
+                        </label>
+
+                        <input type="email"
+                               id="booking-email"
+                               placeholder="Enter your email address"
+                               autocomplete="email"
+                               required>
+
+                    </div>
+
+
+                    <div class="booking-field">
+
+                        <label for="booking-phone">
+                            Phone Number (Optional)
+                        </label>
+
+                        <input type="tel"
+                               id="booking-phone"
+                               placeholder="Enter your phone number"
+                               autocomplete="tel">
+
+                    </div>
+
+
+                    <!-- PARTICIPANTS -->
+
+                    <div class="booking-field">
+
+                        <label for="booking-participants">
+                            Number of Participants *
+                        </label>
+
+                        <select id="booking-participants" required>
+
+                            <option value="1">1 Participant</option>
+                            <option value="2">2 Participants</option>
+                            <option value="3">3 Participants</option>
+                            <option value="4">4 Participants</option>
+                            <option value="5">5 Participants</option>
+
+                        </select>
+
+                    </div>
+
+
+                    <!-- ACCESSIBILITY REQUIREMENTS -->
+
+                    <div class="booking-field">
+
+                        <label for="booking-requirements">
+                            Accessibility Requirements (Optional)
+                        </label>
+
+                        <textarea id="booking-requirements"
+                                  rows="4"
+                                  placeholder="Let us know if you require any additional support"></textarea>
+
+                    </div>
+
+
+                    <!-- PROTOTYPE INFORMATION -->
+
+                    <div class="booking-notice">
+
+                        <i class="fa-solid fa-circle-info"
+                           aria-hidden="true"></i>
+
+                        <p>
+                            This is a demonstration booking system.
+                            No real reservation or payment will be made.
+                            Please use sample personal information.
+                        </p>
+
+                    </div>
+
+
+                    <!-- BOOKING CONFIRMATION CHECKBOX -->
+
+                    <div class="booking-checkbox">
+
+                        <input type="checkbox"
+                               id="booking-agreement"
+                               required>
+
+                        <label for="booking-agreement">
+                            I understand that this is a demonstration
+                            booking and confirm my selected event.
+                        </label>
+
+                    </div>
+
+
+                    <!-- SUBMIT BUTTON -->
+
+                    <button type="submit" class="booking-submit">
+
+                        <i class="fa-solid fa-calendar-check"
+                           aria-hidden="true"></i>
+
+                        Confirm Booking
+
+                    </button>
+
+                    <p id="booking-error"
+                       role="alert"
+                       hidden></p>
+
+                </form>
+
+            </div>
+
+
+            <!-- BOOKING SUMMARY -->
+
+            <aside class="booking-summary">
+
+                <h2>Booking Summary</h2>
+
+                <img id="booking-image"
+                     src="fsocial.png"
+                     alt=""
+                     hidden>
+
+                <h3 id="summary-event">
+                    No Event Selected
+                </h3>
+
+                <p id="summary-description">
+                    Select an event to view your booking details.
+                </p>
+
+
+                <!-- EVENT INFORMATION -->
+
+                <div class="booking-details">
+
+                    <p>
+                        <i class="fa-regular fa-calendar"
+                           aria-hidden="true"></i>
+
+                        <span id="summary-date">
+                            Date not selected
+                        </span>
+                    </p>
+
+                    <p>
+                        <i class="fa-regular fa-clock"
+                           aria-hidden="true"></i>
+
+                        <span id="summary-time">
+                            Time not selected
+                        </span>
+                    </p>
+
+                    <p>
+                        <i class="fa-solid fa-location-dot"
+                           aria-hidden="true"></i>
+
+                        <span id="summary-location">
+                            Location not selected
+                        </span>
+                    </p>
+
+                    <p>
+                        <i class="fa-solid fa-users"
+                           aria-hidden="true"></i>
+
+                        <span id="summary-participants">
+                            1 Participant
+                        </span>
+                    </p>
+
+                </div>
+
+
+                <!-- BOOKING PRICE -->
+
+                <div class="booking-total">
+
+                    <span>Total Cost</span>
+
+                    <strong>Free</strong>
+
+                </div>
+
+
+                <!-- BOOKING SUPPORT -->
+
+                <div class="booking-help">
+
+                    <h3>Need Assistance?</h3>
+
+                    <p>
+                        Contact our team if you need help
+                        with your registration.
+                    </p>
+
+                    <a href="contact.html">
+                        Contact Us
+                    </a>
+
+                </div>
+
+            </aside>
+
+        </div>
+
+    </section>
+
+
+    <!-- BOOKING CONFIRMATION SECTION -->
+
+    <section class="booking-confirmation"
+             id="booking-confirmation"
+             tabindex="-1"
+             hidden>
+
+        <div class="confirmation-box">
+
+            <div class="confirmation-icon">
+
+                <i class="fa-solid fa-check"
+                   aria-hidden="true"></i>
+
+            </div>
+
+            <h2>Booking Successful!</h2>
+
+            <p id="confirmation-message"></p>
+
+            <div class="confirmation-details">
+
+                <p>Booking Reference</p>
+
+                <h3 id="booking-reference"></h3>
+
+                <hr>
+
+                <p id="confirmation-event"></p>
+
+                <p id="confirmation-date"></p>
+
+                <p id="confirmation-time"></p>
+
+                <p id="confirmation-location"></p>
+
+                <p id="confirmation-participants"></p>
+
+            </div>
+
+            <p>
+                Your demonstration booking has been completed.
+                Please keep your reference number.
+            </p>
+
+            <div class="confirmation-buttons">
+
+                <button type="button" id="print-booking">
+
+                    <i class="fa-solid fa-print"
+                       aria-hidden="true"></i>
+
+                    Print Confirmation
+
+                </button>
+
+                <a href="events.html">
+                    Explore More Events
+                </a>
+
+                <a href="wc.html">
+                    Back to Home
+                </a>
+
+            </div>
+
+        </div>
+
+    </section>
+
+</main>
+
+    <!-- FOOTER -->
+
+    <footer>
+
+        <div class="footer-box">
+
+            <div class="footer-about">
+
+                <img src="FIVO Community Wellbeing Logo.png"
+                     alt="FIVO Community Wellbeing Hub Logo">
+
+                <p>
+                    Building a healthier, happier and more
+                    connected community together.
+                </p>
+
+                <div class="social-links">
+
+    <a href="https://www.facebook.com/"
+       aria-label="Facebook">
+        <i class="fa-brands fa-facebook-f" aria-hidden="true"></i>
+    </a>
+
+    <a href="https://www.instagram.com/"
+       aria-label="Instagram">
+        <i class="fa-brands fa-instagram" aria-hidden="true"></i>
+    </a>
+
+    <a href="https://www.linkedin.com/"
+       aria-label="LinkedIn">
+        <i class="fa-brands fa-linkedin-in" aria-hidden="true"></i>
+    </a>
+
+    <a href="https://www.youtube.com/"
+       aria-label="YouTube">
+        <i class="fa-brands fa-youtube" aria-hidden="true"></i>
+    </a>
+
+                </div>
+
+            </div>
+
+            <div class="footer-links">
+
+                <h3>Quick Links</h3>
+
+                <ul>
+            <li><a href="WC.HTML">Home</a></li>
+            <li><a href="services.html">Our Services</a></li>
+            <li><a href="events.html">Upcoming Events</a></li>
+            <li><a href="community.html">Community</a></li>
+            <li><a href="contact.html">Contact Us</a></li>
+            <li><a href="marketplace.html">FIVO Buy N Sell</a></li>
+                </ul>
+
+            </div>
+
+            <div class="footer-services">
+
+                <h3>Our Services</h3>
+
+                <ul>
+                    <li><a href="services.html#mental-health">Mental Health &amp; Wellbeing</a></li>
+                    <li><a href="services.html#fitness">Physical Activities</a></li>
+                    <li><a href="services.html#family">Family Support</a></li>
+                    <li><a href="services.html#social">Social Connection</a></li>
+                </ul>
+
+            </div>
+
+            <div class="footer-contact">
+
+                <h3>Contact Us</h3>
+
+                <p>London, United Kingdom</p>
+
+                <p>Email: info@fivo.uk</p>
+
+                <p>Monday - Friday: 9 AM - 6 PM</p>
+
+            </div>
+
+        </div>
+
+        <div class="footer-bottom">
+
+            <p>
+                &copy; 2026 FIVO Community Wellbeing Hub.
+                All rights reserved.
+            </p>
+
+            <a href="privacy.html">Privacy Policy</a>
+            <a href="terms.html">Terms &amp; Conditions</a>
+            <a href="accessibility.html">Accessibility</a>
+
+        </div>
+
+    </footer>
+
+<!-- BACKGROUND MUSIC -->
+
+<audio id="background-music" autoplay loop preload="auto">
+    <source src="./fivo-music.mp3" type="audio/mpeg">
+</audio>
+
+<button id="music-toggle" class="music-toggle"
+        aria-label="Play background music">
+    <i class="fas fa-music"></i>
+</button>
+
+<script src="./script.js"></script>
+
+</body>
+</html>

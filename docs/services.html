@@ -1,0 +1,563 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Our Services | FIVO Community Wellbeing Hub</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+    <link rel="stylesheet" href="./STYLE.CSS">
+<script type="module"
+    src="https://ajax.googleapis.com/ajax/libs/model-viewer/4.0.0/model-viewer.min.js">
+</script>
+
+</head>
+<body>
+
+
+<nav>
+
+    <img src="FIVO Community Wellbeing Logo.png" alt="FIVO Logo">
+
+    <!-- MOBILE MENU BUTTON -->
+
+    <button class="menu-toggle" id="menu-toggle"
+            type="button"
+            aria-label="Toggle navigation menu"
+            aria-expanded="false"
+            aria-controls="nav-links">
+
+        <span></span>
+        <span></span>
+        <span></span>
+
+    </button>
+
+    <!-- NAVIGATION LINKS -->
+
+    <div class="nav-links" id="nav-links">
+
+<a href="WC.HTML">
+        <i class="fa-solid fa-house" aria-hidden="true"></i> Home
+    </a>
+
+    <a href="services.html">
+        <i class="fa-solid fa-heart-pulse" aria-hidden="true"></i> Services
+    </a>
+
+    <a href="events.html">
+        <i class="fa-solid fa-calendar-days" aria-hidden="true"></i> Events
+    </a>
+
+    <a href="community.html">
+        <i class="fa-solid fa-users" aria-hidden="true"></i> Community
+    </a>
+
+    <a href="contact.html">
+        <i class="fa-solid fa-envelope" aria-hidden="true"></i> Contact
+    </a>
+
+    <a href="marketplace.html">
+        <i class="fa-solid fa-bag-shopping" aria-hidden="true"></i> Buy N Sell
+    </a>
+
+    </div>
+
+</nav>
+
+
+<!-- SERVICE PAGE -->
+
+<main>
+
+    <!-- SERVICE HERO SECTION -->
+
+    <section class="service-hero" id="services">
+
+        <h1>Explore Our Wellbeing Services</h1>
+
+        <p>
+            Discover services designed to support your
+            health, happiness and wellbeing.
+        </p>
+
+        <!-- SERVICE SEARCH -->
+
+        <div class="service-search">
+
+            <i class="fa-solid fa-magnifying-glass"
+               aria-hidden="true"></i>
+
+            <input type="search"
+                   id="service-search"
+                   placeholder="Search for a service..."
+                   aria-label="Search for a service">
+
+        </div>
+
+    </section>
+
+
+    <!-- SERVICE DIRECTORY -->
+
+    <section class="service-directory">
+
+        <h2>Find the Right Support</h2>
+
+        <p>Explore our services and find what is right for you.</p>
+
+
+        <!-- SERVICE FILTERS -->
+
+        <div class="service-filters"
+             role="group"
+             aria-label="Service categories">
+
+            <button type="button"
+                    class="filter-button active"
+                    data-category="all"
+                    aria-pressed="true">
+
+                All Services
+
+            </button>
+
+            <button type="button"
+                    class="filter-button"
+                    data-category="mental"
+                    aria-pressed="false">
+
+                Mental Health
+
+            </button>
+
+            <button type="button"
+                    class="filter-button"
+                    data-category="fitness"
+                    aria-pressed="false">
+
+                Physical Activities
+
+            </button>
+
+            <button type="button"
+                    class="filter-button"
+                    data-category="family"
+                    aria-pressed="false">
+
+                Family Support
+
+            </button>
+
+            <button type="button"
+                    class="filter-button"
+                    data-category="social"
+                    aria-pressed="false">
+
+                Social Connection
+
+            </button>
+
+        </div>
+
+
+        <!-- SERVICE RESULTS -->
+
+        <p id="service-results" role="status">
+            Showing 8 services
+        </p>
+
+
+        <!-- SERVICE CARDS -->
+
+        <div class="service-directory-box">
+
+
+            <!-- MENTAL HEALTH SUPPORT -->
+
+            <article class="service-item"
+                     data-category="mental"
+                     id="mental-health">
+
+                <img src="fment.png"
+                     alt="Mental health support">
+
+                <div class="service-information">
+
+                    <span>Mental Health</span>
+
+                    <h3>Individual Counselling</h3>
+
+                    <p>
+                        Access emotional support and guidance
+                        to improve your mental wellbeing.
+                    </p>
+
+                    <a href="contact.html">
+                        Enquire Now
+                    </a>
+
+                </div>
+
+            </article>
+
+
+            <!-- MINDFULNESS -->
+
+            <article class="service-item"
+                     data-category="mental">
+
+                <img src="Serene Indoor Meditation Sanctuary-1.png"
+                     alt="Mental wellbeing activities">
+
+                <div class="service-information">
+
+                    <span>Mental Health</span>
+
+                    <h3>Mindfulness &amp; Relaxation</h3>
+
+                    <p>
+                        Learn relaxation techniques and
+                        discover ways to manage everyday stress.
+                    </p>
+
+                    <a href="booking.html?event=mindfulness">
+                        Book Now
+                    </a>
+
+                </div>
+
+            </article>
+
+
+            <!-- PHYSICAL ACTIVITIES -->
+
+            <article class="service-item"
+                     data-category="fitness"
+                     id="fitness">
+
+                <img src="factivity.png"
+                     alt="Community physical activities">
+
+                <div class="service-information">
+
+                    <span>Physical Activities</span>
+
+                    <h3>Community Fitness Sessions</h3>
+
+                    <p>
+                        Stay active and improve your physical
+                        wellbeing through group fitness activities.
+                    </p>
+
+                    <a href="booking.html?event=fitness">
+                        Book Now
+                    </a>
+
+                </div>
+
+            </article>
+
+
+            <!-- WALKING GROUP -->
+
+            <article class="service-item"
+                     data-category="fitness">
+
+                <img src="Friends Walking Through the Park.png"
+                     alt="Outdoor physical activities">
+
+                <div class="service-information">
+
+                    <span>Physical Activities</span>
+
+                    <h3>Community Walking Group</h3>
+
+                    <p>
+                        Enjoy outdoor activities, stay healthy
+                        and connect with your local community.
+                    </p>
+
+                    <a href="contact.html">
+                        Enquire Now
+                    </a>
+
+                </div>
+
+            </article>
+
+
+            <!-- FAMILY SUPPORT -->
+
+            <article class="service-item"
+                     data-category="family"
+                     id="family">
+
+                <img src="fs.png"
+                     alt="Family support services">
+
+                <div class="service-information">
+
+                    <span>Family Support</span>
+
+                    <h3>Parent &amp; Family Support</h3>
+
+                    <p>
+                        Discover guidance and support services
+                        for parents, carers and families.
+                    </p>
+
+                    <a href="contact.html">
+                        Enquire Now
+                    </a>
+
+                </div>
+
+            </article>
+
+
+            <!-- FAMILY ACTIVITIES -->
+
+            <article class="service-item"
+                     data-category="family">
+
+                <img src="fff.png"
+                     alt="Family enjoying activities together">
+
+                <div class="service-information">
+
+                    <span>Family Support</span>
+
+                    <h3>Family Wellbeing Activities</h3>
+
+                    <p>
+                        Spend quality time together through
+                        enjoyable family and community activities.
+                    </p>
+
+                    <a href="booking.html?event=family">
+                        Book Now
+                    </a>
+
+                </div>
+
+            </article>
+
+
+            <!-- SOCIAL CONNECTION -->
+
+            <article class="service-item"
+                     data-category="social"
+                     id="social">
+
+                <img src="Warm Community Gathering with Green Mugs-3.png"
+                     alt="Community social activities">
+
+                <div class="service-information">
+
+                    <span>Social Connection</span>
+
+                    <h3>Community Social Groups</h3>
+
+                    <p>
+                        Meet new people, build friendships
+                        and feel connected to your community.
+                    </p>
+
+                    <a href="contact.html">
+                        Enquire Now
+                    </a>
+
+                </div>
+
+            </article>
+
+
+            <!-- COMMUNITY VOLUNTEERING -->
+
+            <article class="service-item"
+                     data-category="social">
+
+                <img src="fcg.png"
+                     alt="Community gardening initiative">
+
+                <div class="service-information">
+
+                    <span>Social Connection</span>
+
+                    <h3>Community Volunteering</h3>
+
+                    <p>
+                        Develop new skills, support local initiatives
+                        and make a positive difference.
+                    </p>
+
+                    <a href="contact.html">
+                        Enquire Now
+                    </a>
+
+                </div>
+
+            </article>
+
+        </div>
+
+
+        <!-- NO SEARCH RESULTS -->
+
+        <div class="no-services" id="no-services" hidden>
+
+            <i class="fa-solid fa-magnifying-glass"
+               aria-hidden="true"></i>
+
+            <h3>No Services Found</h3>
+
+            <p>
+                Try searching for another service
+                or select a different category.
+            </p>
+
+            <button type="button" id="reset-services">
+                View All Services
+            </button>
+
+        </div>
+
+    </section>
+
+
+    <!-- SERVICE SUPPORT -->
+
+    <section class="service-support">
+
+        <i class="fa-solid fa-hand-holding-heart"
+           aria-hidden="true"></i>
+
+        <h2>Not Sure Where to Start?</h2>
+
+        <p>
+            Our team is here to help you find the right
+            services and support for your wellbeing.
+        </p>
+
+        <a href="contact.html">Contact Us</a>
+
+    </section>
+
+</main>
+
+
+    <!-- FOOTER -->
+
+    <footer>
+
+        <div class="footer-box">
+
+            <div class="footer-about">
+
+                <img src="FIVO Community Wellbeing Logo.png"
+                     alt="FIVO Community Wellbeing Hub Logo">
+
+                <p>
+                    Building a healthier, happier and more
+                    connected community together.
+                </p>
+
+                <div class="social-links">
+
+    <a href="https://www.facebook.com/"
+       aria-label="Facebook">
+        <i class="fa-brands fa-facebook-f" aria-hidden="true"></i>
+    </a>
+
+    <a href="https://www.instagram.com/"
+       aria-label="Instagram">
+        <i class="fa-brands fa-instagram" aria-hidden="true"></i>
+    </a>
+
+    <a href="https://www.linkedin.com/"
+       aria-label="LinkedIn">
+        <i class="fa-brands fa-linkedin-in" aria-hidden="true"></i>
+    </a>
+
+    <a href="https://www.youtube.com/"
+       aria-label="YouTube">
+        <i class="fa-brands fa-youtube" aria-hidden="true"></i>
+    </a>
+
+                </div>
+
+            </div>
+
+            <div class="footer-links">
+
+                <h3>Quick Links</h3>
+
+                <ul>
+            <li><a href="WC.HTML">Home</a></li>
+            <li><a href="services.html">Our Services</a></li>
+            <li><a href="events.html">Upcoming Events</a></li>
+            <li><a href="community.html">Community</a></li>
+            <li><a href="contact.html">Contact Us</a></li>
+            <li><a href="marketplace.html">FIVO Buy N Sell</a></li>
+                </ul>
+
+            </div>
+
+            <div class="footer-services">
+
+                <h3>Our Services</h3>
+
+                <ul>
+                    <li><a href="services.html#mental-health">Mental Health &amp; Wellbeing</a></li>
+                    <li><a href="services.html#fitness">Physical Activities</a></li>
+                    <li><a href="services.html#family">Family Support</a></li>
+                    <li><a href="services.html#social">Social Connection</a></li>
+                </ul>
+
+            </div>
+
+            <div class="footer-contact">
+
+                <h3>Contact Us</h3>
+
+                <p>London, United Kingdom</p>
+
+                <p>Email: info@fivo.uk</p>
+
+                <p>Monday - Friday: 9 AM - 6 PM</p>
+
+            </div>
+
+        </div>
+
+        <div class="footer-bottom">
+
+            <p>
+                &copy; 2026 FIVO Community Wellbeing Hub.
+                All rights reserved.
+            </p>
+
+            <a href="privacy.html">Privacy Policy</a>
+            <a href="terms.html">Terms &amp; Conditions</a>
+            <a href="accessibility.html">Accessibility</a>
+
+        </div>
+
+    </footer>
+
+<!-- BACKGROUND MUSIC -->
+
+<audio id="background-music" autoplay loop preload="auto">
+    <source src="./fivo-music.mp3" type="audio/mpeg">
+</audio>
+
+<button id="music-toggle" class="music-toggle"
+        aria-label="Play background music">
+    <i class="fas fa-music"></i>
+</button>
+
+<script src="./script.js"></script>
+
+</body>
+</html>

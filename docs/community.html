@@ -1,0 +1,758 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Our Community | FIVO Community Wellbeing Hub</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+    <link rel="stylesheet" href="./STYLE.CSS">
+<script type="module"
+    src="https://ajax.googleapis.com/ajax/libs/model-viewer/4.0.0/model-viewer.min.js">
+</script>
+
+</head>
+<body>
+
+
+<nav>
+
+    <img src="FIVO Community Wellbeing Logo.png" alt="FIVO Logo">
+
+    <!-- MOBILE MENU BUTTON -->
+
+    <button class="menu-toggle" id="menu-toggle"
+            type="button"
+            aria-label="Toggle navigation menu"
+            aria-expanded="false"
+            aria-controls="nav-links">
+
+        <span></span>
+        <span></span>
+        <span></span>
+
+    </button>
+
+    <!-- NAVIGATION LINKS -->
+
+    <div class="nav-links" id="nav-links">
+
+<a href="WC.HTML">
+        <i class="fa-solid fa-house" aria-hidden="true"></i> Home
+    </a>
+
+    <a href="services.html">
+        <i class="fa-solid fa-heart-pulse" aria-hidden="true"></i> Services
+    </a>
+
+    <a href="events.html">
+        <i class="fa-solid fa-calendar-days" aria-hidden="true"></i> Events
+    </a>
+
+    <a href="community.html">
+        <i class="fa-solid fa-users" aria-hidden="true"></i> Community
+    </a>
+
+    <a href="contact.html">
+        <i class="fa-solid fa-envelope" aria-hidden="true"></i> Contact
+    </a>
+
+    <a href="marketplace.html">
+        <i class="fa-solid fa-bag-shopping" aria-hidden="true"></i> Buy N Sell
+    </a>
+
+    </div>
+
+</nav>
+
+
+<!-- COMMUNITY PAGE -->
+
+<main>
+
+    <!-- COMMUNITY HERO SECTION -->
+
+    <section class="community-hero" id="community">
+
+        <span>CONNECT. SUPPORT. GROW.</span>
+
+        <h1>Together, We Build a Better Community</h1>
+
+        <p>
+            Discover inspiring stories, celebrate achievements
+            and explore the positive impact of our community.
+        </p>
+
+        <a href="#community-stories">Explore Our Stories</a>
+
+    </section>
+
+
+    <!-- FEATURED COMMUNITY STORY -->
+
+    <section class="community-featured">
+
+        <div class="community-featured-image">
+
+            <img src="fcg.png"
+                 alt="Community members working together in a garden">
+
+        </div>
+
+        <div class="community-featured-content">
+
+            <span class="community-label">Featured Story</span>
+
+            <h2>Growing Together Through Community Gardening</h2>
+
+            <p class="community-date">
+
+                <i class="fa-regular fa-calendar"
+                   aria-hidden="true"></i>
+
+                5 December 2026
+
+            </p>
+
+            <p>
+                Our community garden initiative brings people
+                together to create a welcoming green space,
+                develop new skills and improve their wellbeing.
+            </p>
+
+            <p>
+                Through teamwork and shared experiences,
+                community members can build meaningful
+                relationships while supporting a greener future.
+            </p>
+
+            <a href="booking.html?event=gardening">
+                Join Our Gardening Event
+            </a>
+
+        </div>
+
+    </section>
+
+
+    <!-- COMMUNITY STORIES SECTION -->
+
+    <section class="community-stories" id="community-stories">
+
+        <h2>Community News &amp; Success Stories</h2>
+
+        <p>
+            Explore the stories, experiences and initiatives
+            that bring our community together.
+        </p>
+
+        <p class="community-demo-notice">
+            The following stories are illustrative content
+            created for the FIVO website prototype.
+        </p>
+
+
+        <!-- COMMUNITY CATEGORY FILTERS -->
+
+        <div class="community-filters"
+             role="group"
+             aria-label="Filter community stories">
+
+            <button type="button"
+                    class="community-filter active"
+                    data-category="all"
+                    aria-pressed="true">
+
+                All Stories
+
+            </button>
+
+            <button type="button"
+                    class="community-filter"
+                    data-category="news"
+                    aria-pressed="false">
+
+                Community News
+
+            </button>
+
+            <button type="button"
+                    class="community-filter"
+                    data-category="success"
+                    aria-pressed="false">
+
+                Success Stories
+
+            </button>
+
+            <button type="button"
+                    class="community-filter"
+                    data-category="initiative"
+                    aria-pressed="false">
+
+                Community Initiatives
+
+            </button>
+
+        </div>
+
+        <p id="community-results" role="status">
+            Showing 6 stories
+        </p>
+
+
+        <!-- COMMUNITY STORY CARDS -->
+
+        <div class="community-story-box">
+
+
+            <!-- STORY ONE -->
+
+            <article class="community-story"
+                     data-category="initiative">
+
+                <img src="fcg.png"
+                     alt="Volunteers working in a community garden">
+
+                <div class="community-story-information">
+
+                    <span class="community-label">
+                        Community Initiative
+                    </span>
+
+                    <p class="community-date">
+                        5 December 2026
+                    </p>
+
+                    <h3>Community Garden Initiative</h3>
+
+                    <p>
+                        Bringing people together through gardening,
+                        volunteering and environmental awareness.
+                    </p>
+
+                    <div class="community-full-story"
+                         id="community-story-one"
+                         hidden>
+
+                        <p>
+                            The initiative encourages residents
+                            to share gardening knowledge, grow
+                            plants and spend time outdoors.
+                            Participants can develop practical
+                            skills while reducing social isolation
+                            and building friendships.
+                        </p>
+
+                    </div>
+
+                    <button type="button"
+                            class="community-read-more"
+                            aria-expanded="false"
+                            aria-controls="community-story-one">
+
+                        Read More
+
+                    </button>
+
+                </div>
+
+            </article>
+
+
+            <!-- STORY TWO -->
+
+            <article class="community-story"
+                     data-category="news">
+
+                <img src="ffday.png"
+                     alt="Community members participating in fitness activities">
+
+                <div class="community-story-information">
+
+                    <span class="community-label">
+                        Community News
+                    </span>
+
+                    <p class="community-date">
+                        3 December 2026
+                    </p>
+
+                    <h3>Building a Healthier Community</h3>
+
+                    <p>
+                        Encouraging healthier lifestyles through
+                        accessible physical activities and exercise.
+                    </p>
+
+                    <div class="community-full-story"
+                         id="community-story-two"
+                         hidden>
+
+                        <p>
+                            FIVO promotes physical wellbeing
+                            through group fitness sessions,
+                            outdoor activities and walking groups.
+                            Activities are designed to encourage
+                            participation regardless of previous
+                            fitness experience.
+                        </p>
+
+                    </div>
+
+                    <button type="button"
+                            class="community-read-more"
+                            aria-expanded="false"
+                            aria-controls="community-story-two">
+
+                        Read More
+
+                    </button>
+
+                </div>
+
+            </article>
+
+
+            <!-- STORY THREE -->
+
+            <article class="community-story"
+                     data-category="success">
+
+                <img src="fff.png"
+                     alt="Families enjoying activities together">
+
+                <div class="community-story-information">
+
+                    <span class="community-label">
+                        Success Story
+                    </span>
+
+                    <p class="community-date">
+                        1 December 2026
+                    </p>
+
+                    <h3>Supporting Local Families</h3>
+
+                    <p>
+                        Discover how family activities can
+                        strengthen relationships and improve wellbeing.
+                    </p>
+
+                    <div class="community-full-story"
+                         id="community-story-three"
+                         hidden>
+
+                        <p>
+                            In this illustrative success story,
+                            a family discovers new opportunities
+                            to spend quality time together through
+                            creative workshops and community events.
+                            These activities help them build confidence
+                            and connect with other local families.
+                        </p>
+
+                    </div>
+
+                    <button type="button"
+                            class="community-read-more"
+                            aria-expanded="false"
+                            aria-controls="community-story-three">
+
+                        Read More
+
+                    </button>
+
+                </div>
+
+            </article>
+
+
+            <!-- STORY FOUR -->
+
+            <article class="community-story"
+                     data-category="success">
+
+                <img src="Serene Indoor Meditation Sanctuary-1.png"
+                     alt="Woman practising mindfulness and relaxation">
+
+                <div class="community-story-information">
+
+                    <span class="community-label">
+                        Success Story
+                    </span>
+
+                    <p class="community-date">
+                        28 November 2026
+                    </p>
+
+                    <h3>A Journey Towards Better Mental Wellbeing</h3>
+
+                    <p>
+                        Exploring how mindfulness and relaxation
+                        can support everyday emotional wellbeing.
+                    </p>
+
+                    <div class="community-full-story"
+                         id="community-story-four"
+                         hidden>
+
+                        <p>
+                            This illustrative story follows a
+                            community member who introduces
+                            mindfulness into their daily routine.
+                            Through relaxation exercises and
+                            supportive group activities, they
+                            discover new ways to manage everyday
+                            stress and make time for themselves.
+                        </p>
+
+                    </div>
+
+                    <button type="button"
+                            class="community-read-more"
+                            aria-expanded="false"
+                            aria-controls="community-story-four">
+
+                        Read More
+
+                    </button>
+
+                </div>
+
+            </article>
+
+
+            <!-- STORY FIVE -->
+
+            <article class="community-story"
+                     data-category="initiative">
+
+                <img src="Friends Walking Through the Park.png"
+                     alt="Community walking group enjoying an outdoor walk">
+
+                <div class="community-story-information">
+
+                    <span class="community-label">
+                        Community Initiative
+                    </span>
+
+                    <p class="community-date">
+                        25 November 2026
+                    </p>
+
+                    <h3>Every Step Brings Us Together</h3>
+
+                    <p>
+                        Making physical activity more enjoyable
+                        through friendly community walking groups.
+                    </p>
+
+                    <div class="community-full-story"
+                         id="community-story-five"
+                         hidden>
+
+                        <p>
+                            Community walking groups provide
+                            opportunities to explore local green
+                            spaces, meet new people and enjoy
+                            gentle physical activity.
+                            Participants are encouraged to walk
+                            at a comfortable pace.
+                        </p>
+
+                    </div>
+
+                    <button type="button"
+                            class="community-read-more"
+                            aria-expanded="false"
+                            aria-controls="community-story-five">
+
+                        Read More
+
+                    </button>
+
+                </div>
+
+            </article>
+
+
+            <!-- STORY SIX -->
+
+            <article class="community-story"
+                     data-category="news">
+
+                <img src="Warm Community Gathering with Green Mugs-3.png"
+                     alt="Community members sharing a friendly conversation">
+
+                <div class="community-story-information">
+
+                    <span class="community-label">
+                        Community News
+                    </span>
+
+                    <p class="community-date">
+                        22 November 2026
+                    </p>
+
+                    <h3>Creating Meaningful Connections</h3>
+
+                    <p>
+                        Providing welcoming social spaces where
+                        everyone feels included and supported.
+                    </p>
+
+                    <div class="community-full-story"
+                         id="community-story-six"
+                         hidden>
+
+                        <p>
+                            FIVO's social activities encourage
+                            residents to meet people from different
+                            backgrounds and share their experiences.
+                            Coffee mornings and group discussions
+                            offer a welcoming environment for
+                            developing new friendships.
+                        </p>
+
+                    </div>
+
+                    <button type="button"
+                            class="community-read-more"
+                            aria-expanded="false"
+                            aria-controls="community-story-six">
+
+                        Read More
+
+                    </button>
+
+                </div>
+
+            </article>
+
+        </div>
+
+    </section>
+
+
+    <!-- COMMUNITY VALUES SECTION -->
+
+    <section class="community-values">
+
+        <h2>What Brings Us Together</h2>
+
+        <p>
+            Creating a healthier, more inclusive
+            and connected community.
+        </p>
+
+        <div class="community-values-box">
+
+            <div class="community-value">
+
+                <i class="fa-solid fa-hand-holding-heart"
+                   aria-hidden="true"></i>
+
+                <h3>Support</h3>
+
+                <p>
+                    Supporting individuals and families
+                    throughout their wellbeing journey.
+                </p>
+
+            </div>
+
+            <div class="community-value">
+
+                <i class="fa-solid fa-people-group"
+                   aria-hidden="true"></i>
+
+                <h3>Connection</h3>
+
+                <p>
+                    Creating meaningful relationships
+                    and reducing social isolation.
+                </p>
+
+            </div>
+
+            <div class="community-value">
+
+                <i class="fa-solid fa-seedling"
+                   aria-hidden="true"></i>
+
+                <h3>Growth</h3>
+
+                <p>
+                    Encouraging personal development
+                    and healthier everyday lifestyles.
+                </p>
+
+            </div>
+
+            <div class="community-value">
+
+                <i class="fa-solid fa-universal-access"
+                   aria-hidden="true"></i>
+
+                <h3>Inclusion</h3>
+
+                <p>
+                    Creating accessible opportunities
+                    for people from all backgrounds.
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- GET INVOLVED SECTION -->
+
+    <section class="community-involved">
+
+        <i class="fa-solid fa-handshake"
+           aria-hidden="true"></i>
+
+        <h2>Become Part of Our Story</h2>
+
+        <p>
+            Whether you want to volunteer, attend an event
+            or share your experiences, there is a place
+            for everyone at FIVO.
+        </p>
+
+        <div class="community-involved-buttons">
+
+            <a href="events.html">
+                Explore Events
+            </a>
+
+            <a href="contact.html">
+                Get Involved
+            </a>
+
+        </div>
+
+    </section>
+
+</main>
+
+
+
+    <!-- FOOTER -->
+
+    <footer>
+
+        <div class="footer-box">
+
+            <div class="footer-about">
+
+                <img src="FIVO Community Wellbeing Logo.png"
+                     alt="FIVO Community Wellbeing Hub Logo">
+
+                <p>
+                    Building a healthier, happier and more
+                    connected community together.
+                </p>
+
+                <div class="social-links">
+
+    <a href="https://www.facebook.com/"
+       aria-label="Facebook">
+        <i class="fa-brands fa-facebook-f" aria-hidden="true"></i>
+    </a>
+
+    <a href="https://www.instagram.com/"
+       aria-label="Instagram">
+        <i class="fa-brands fa-instagram" aria-hidden="true"></i>
+    </a>
+
+    <a href="https://www.linkedin.com/"
+       aria-label="LinkedIn">
+        <i class="fa-brands fa-linkedin-in" aria-hidden="true"></i>
+    </a>
+
+    <a href="https://www.youtube.com/"
+       aria-label="YouTube">
+        <i class="fa-brands fa-youtube" aria-hidden="true"></i>
+    </a>
+
+                </div>
+
+            </div>
+
+            <div class="footer-links">
+
+                <h3>Quick Links</h3>
+
+                <ul>
+            <li><a href="WC.HTML">Home</a></li>
+            <li><a href="services.html">Our Services</a></li>
+            <li><a href="events.html">Upcoming Events</a></li>
+            <li><a href="community.html">Community</a></li>
+            <li><a href="contact.html">Contact Us</a></li>
+            <li><a href="marketplace.html">FIVO Buy N Sell</a></li>
+                </ul>
+
+            </div>
+
+            <div class="footer-services">
+
+                <h3>Our Services</h3>
+
+                <ul>
+                    <li><a href="services.html#mental-health">Mental Health &amp; Wellbeing</a></li>
+                    <li><a href="services.html#fitness">Physical Activities</a></li>
+                    <li><a href="services.html#family">Family Support</a></li>
+                    <li><a href="services.html#social">Social Connection</a></li>
+                </ul>
+
+            </div>
+
+            <div class="footer-contact">
+
+                <h3>Contact Us</h3>
+
+                <p>London, United Kingdom</p>
+
+                <p>Email: info@fivo.example</p>
+
+                <p>Monday - Friday: 9 AM - 6 PM</p>
+
+            </div>
+
+        </div>
+
+        <div class="footer-bottom">
+
+            <p>
+                &copy; 2026 FIVO Community Wellbeing Hub.
+                All rights reserved.
+            </p>
+
+            <a href="privacy.html">Privacy Policy</a>
+            <a href="terms.html">Terms &amp; Conditions</a>
+            <a href="accessibility.html">Accessibility</a>
+
+        </div>
+
+    </footer>
+
+<!-- BACKGROUND MUSIC -->
+
+<audio id="background-music" autoplay loop preload="auto">
+    <source src="./fivo-music.mp3" type="audio/mpeg">
+</audio>
+
+<button id="music-toggle" class="music-toggle"
+        aria-label="Play background music">
+    <i class="fas fa-music"></i>
+</button>
+
+<script src="./script.js"></script>
+
+</body>
+</html>

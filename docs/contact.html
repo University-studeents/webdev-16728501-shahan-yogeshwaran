@@ -1,0 +1,741 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact us | FIVO Community Wellbeing Hub</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+    <link rel="stylesheet" href="./STYLE.CSS">
+<script type="module"
+    src="https://ajax.googleapis.com/ajax/libs/model-viewer/4.0.0/model-viewer.min.js">
+</script>
+
+</head>
+<body>
+
+
+<nav>
+
+    <img src="FIVO Community Wellbeing Logo.png" alt="FIVO Logo">
+
+    <!-- MOBILE MENU BUTTON -->
+
+    <button class="menu-toggle" id="menu-toggle"
+            type="button"
+            aria-label="Toggle navigation menu"
+            aria-expanded="false"
+            aria-controls="nav-links">
+
+        <span></span>
+        <span></span>
+        <span></span>
+
+    </button>
+
+    <!-- NAVIGATION LINKS -->
+
+    <div class="nav-links" id="nav-links">
+
+<a href="WC.HTML">
+        <i class="fa-solid fa-house" aria-hidden="true"></i> Home
+    </a>
+
+    <a href="services.html">
+        <i class="fa-solid fa-heart-pulse" aria-hidden="true"></i> Services
+    </a>
+
+    <a href="events.html">
+        <i class="fa-solid fa-calendar-days" aria-hidden="true"></i> Events
+    </a>
+
+    <a href="community.html">
+        <i class="fa-solid fa-users" aria-hidden="true"></i> Community
+    </a>
+
+    <a href="contact.html">
+        <i class="fa-solid fa-envelope" aria-hidden="true"></i> Contact
+    </a>
+
+    <a href="marketplace.html">
+        <i class="fa-solid fa-bag-shopping" aria-hidden="true"></i> Buy N Sell
+    </a>
+
+    </div>
+
+</nav>
+
+
+
+<!-- CONTACT PAGE -->
+
+<main>
+
+    <!-- CONTACT HERO SECTION -->
+
+    <section class="support-hero" id="contact">
+
+        <span>WE ARE HERE FOR YOU</span>
+
+        <h1>How Can We Help You?</h1>
+
+        <p>
+            Whether you have a question, need support or want
+            to get involved, our community is here for you.
+        </p>
+
+    </section>
+
+
+    <!-- CONTACT INFORMATION SECTION -->
+
+    <section class="support-information">
+
+        <div class="support-information-box">
+
+
+            <!-- EMAIL INFORMATION -->
+
+            <div class="support-information-card">
+
+                <i class="fa-solid fa-envelope"
+                   aria-hidden="true"></i>
+
+                <h3>Email Us</h3>
+
+                <p>
+                    Get in touch with our community support team.
+                </p>
+
+                <span>info@fivo.uk</span>
+
+            </div>
+
+
+            <!-- LOCATION INFORMATION -->
+
+            <div class="support-information-card">
+
+                <i class="fa-solid fa-location-dot"
+                   aria-hidden="true"></i>
+
+                <h3>Visit Our Hub</h3>
+
+                <p>
+                    Discover a welcoming space for everyone.
+                </p>
+
+                <span>London, United Kingdom</span>
+
+            </div>
+
+
+            <!-- OPENING HOURS INFORMATION -->
+
+            <div class="support-information-card">
+
+                <i class="fa-regular fa-clock"
+                   aria-hidden="true"></i>
+
+                <h3>Opening Hours</h3>
+
+                <p>
+                    Monday - Friday: 9 AM - 6 PM
+                </p>
+
+                <span>Saturday: 10 AM - 4 PM</span>
+
+                <p>Sunday: Closed</p>
+
+            </div>
+
+
+            <!-- COMMUNITY SUPPORT INFORMATION -->
+
+            <div class="support-information-card">
+
+                <i class="fa-solid fa-hand-holding-heart"
+                   aria-hidden="true"></i>
+
+                <h3>Community Support</h3>
+
+                <p>
+                    Explore services designed to support
+                    your everyday wellbeing.
+                </p>
+
+                <a href="services.html">
+                    Explore Services
+                </a>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- CONTACT FORM SECTION -->
+
+    <section class="support-contact-section">
+
+        <div class="support-contact-container">
+
+
+            <!-- CONTACT FORM -->
+
+            <div class="support-form-box">
+
+                <h2>Send Us a Message</h2>
+
+                <p>
+                    Complete the form below.
+                    Fields marked with * are required.
+                </p>
+
+                <form id="support-form">
+
+
+                    <!-- FULL NAME -->
+
+                    <div class="support-field">
+
+                        <label for="support-name">
+                            Full Name *
+                        </label>
+
+                        <input type="text"
+                               id="support-name"
+                               placeholder="Enter your full name"
+                               autocomplete="name"
+                               required>
+
+                    </div>
+
+
+                    <!-- EMAIL ADDRESS -->
+
+                    <div class="support-field">
+
+                        <label for="support-email">
+                            Email Address *
+                        </label>
+
+                        <input type="email"
+                               id="support-email"
+                               placeholder="Enter your email address"
+                               autocomplete="email"
+                               required>
+
+                    </div>
+
+
+                    <!-- PHONE NUMBER -->
+
+                    <div class="support-field">
+
+                        <label for="support-phone">
+                            Phone Number (Optional)
+                        </label>
+
+                        <input type="tel"
+                               id="support-phone"
+                               placeholder="Enter your phone number"
+                               autocomplete="tel">
+
+                    </div>
+
+
+                    <!-- ENQUIRY CATEGORY -->
+
+                    <div class="support-field">
+
+                        <label for="support-subject">
+                            How Can We Help? *
+                        </label>
+
+                        <select id="support-subject" required>
+
+                            <option value="">
+                                Select an enquiry category
+                            </option>
+
+                            <option value="general">
+                                General Enquiry
+                            </option>
+
+                            <option value="services">
+                                Wellbeing Services
+                            </option>
+
+                            <option value="booking">
+                                Event Booking
+                            </option>
+
+                            <option value="volunteering">
+                                Volunteering Opportunities
+                            </option>
+
+                            <option value="accessibility">
+                                Accessibility Support
+                            </option>
+
+                            <option value="feedback">
+                                Feedback and Suggestions
+                            </option>
+
+                            <option value="other">
+                                Other
+                            </option>
+
+                        </select>
+
+                    </div>
+
+
+                    <!-- MESSAGE -->
+
+                    <div class="support-field">
+
+                        <label for="support-message">
+                            Your Message *
+                        </label>
+
+                        <textarea id="support-message"
+                                  rows="6"
+                                  maxlength="500"
+                                  placeholder="How can we help you?"
+                                  aria-describedby="support-character-count"
+                                  required></textarea>
+
+                        <span id="support-character-count">
+                            0 / 500 characters
+                        </span>
+
+                    </div>
+
+
+                    <!-- DEMONSTRATION NOTICE -->
+
+                    <div class="support-notice">
+
+                        <i class="fa-solid fa-circle-info"
+                           aria-hidden="true"></i>
+
+                        <p>
+                            This is a demonstration contact form.
+                            Please use sample information and avoid
+                            sharing sensitive personal details.
+                            No real message will be sent.
+                        </p>
+
+                    </div>
+
+
+                    <!-- CONFIRMATION CHECKBOX -->
+
+                    <div class="support-checkbox">
+
+                        <input type="checkbox"
+                               id="support-agreement"
+                               required>
+
+                        <label for="support-agreement">
+                            I understand that this is a
+                            demonstration contact form.
+                        </label>
+
+                    </div>
+
+
+                    <!-- SUBMIT BUTTON -->
+
+                    <button type="submit"
+                            class="support-submit">
+
+                        <i class="fa-solid fa-paper-plane"
+                           aria-hidden="true"></i>
+
+                        Send Message
+
+                    </button>
+
+                    <p id="support-error"
+                       role="alert"
+                       hidden></p>
+
+                </form>
+
+
+                <!-- MESSAGE CONFIRMATION -->
+
+                <div class="support-success"
+                     id="support-success"
+                     tabindex="-1"
+                     hidden>
+
+                    <i class="fa-solid fa-circle-check"
+                       aria-hidden="true"></i>
+
+                    <h2>Thank You for Contacting Us!</h2>
+
+                    <p id="support-success-message"></p>
+
+                    <p>
+                        Your demonstration enquiry has been
+                        completed successfully.
+                        No email has been sent.
+                    </p>
+
+                    <button type="button"
+                            id="support-new-message">
+
+                        Send Another Message
+
+                    </button>
+
+                </div>
+
+            </div>
+
+
+            <!-- CONTACT SUPPORT IMAGE -->
+
+            <aside class="support-side">
+
+                <img src="Welcoming Community Wellbeing Hub Reception.png"
+                     alt="Friendly community support team welcoming visitors">
+
+                <div class="support-side-content">
+
+                    <h2>Support Starts With a Conversation</h2>
+
+                    <p>
+                        Everyone deserves access to support,
+                        meaningful connections and opportunities
+                        to improve their wellbeing.
+                    </p>
+
+                    <p>
+                        Explore our services, attend community
+                        events or discover ways to get involved.
+                    </p>
+
+                    <a href="services.html">
+                        Discover Our Services
+                    </a>
+
+                    <a href="events.html">
+                        Explore Upcoming Events
+                    </a>
+
+                </div>
+
+
+                <!-- URGENT SUPPORT INFORMATION -->
+
+                <div class="support-urgent">
+
+                    <h3>
+
+                        <i class="fa-solid fa-circle-info"
+                           aria-hidden="true"></i>
+
+                        Need Urgent Support?
+
+                    </h3>
+
+                    <p>
+                        FIVO is not an emergency service.
+                    </p>
+
+                    <p>
+                        For a life-threatening emergency
+                        in the UK, call 999.
+                    </p>
+
+                    <p>
+                        For urgent medical advice,
+                        contact NHS 111.
+                    </p>
+
+                    <a href="https://111.nhs.uk/">
+                        Visit NHS 111
+                    </a>
+
+                </div>
+
+            </aside>
+
+        </div>
+
+    </section>
+
+
+    <!-- FREQUENTLY ASKED QUESTIONS -->
+
+    <section class="support-faq">
+
+        <h2>Frequently Asked Questions</h2>
+
+        <p>
+            Find answers to common questions about FIVO.
+        </p>
+
+        <div class="support-faq-box">
+
+
+            <!-- QUESTION ONE -->
+
+            <details class="support-question">
+
+                <summary>
+                    What is FIVO Community Wellbeing Hub?
+                </summary>
+
+                <p>
+                    FIVO is a community wellbeing website
+                    prototype designed to connect individuals
+                    and families with wellbeing services,
+                    community activities and support.
+                </p>
+
+            </details>
+
+
+            <!-- QUESTION TWO -->
+
+            <details class="support-question">
+
+                <summary>
+                    How can I book a community event?
+                </summary>
+
+                <p>
+                    Visit our Events page, select an activity
+                    and click Book Now. Complete the registration
+                    form to receive a demonstration booking
+                    confirmation.
+                </p>
+
+                <a href="events.html">Explore Events</a>
+
+            </details>
+
+
+            <!-- QUESTION THREE -->
+
+            <details class="support-question">
+
+                <summary>
+                    Are community events free?
+                </summary>
+
+                <p>
+                    All events displayed in the current
+                    FIVO prototype are free demonstration
+                    activities.
+                </p>
+
+            </details>
+
+
+            <!-- QUESTION FOUR -->
+
+            <details class="support-question">
+
+                <summary>
+                    Can I volunteer with FIVO?
+                </summary>
+
+                <p>
+                    You can explore community initiatives
+                    through our Community page and select
+                    Volunteering Opportunities in the
+                    demonstration contact form.
+                </p>
+
+                <a href="community.html">
+                    Explore Our Community
+                </a>
+
+            </details>
+
+
+            <!-- QUESTION FIVE -->
+
+            <details class="support-question">
+
+                <summary>
+                    Can I request accessibility support?
+                </summary>
+
+                <p>
+                    The booking form includes an optional
+                    accessibility requirements field.
+                    You can also select Accessibility Support
+                    in the contact form.
+                </p>
+
+            </details>
+
+
+            <!-- QUESTION SIX -->
+
+            <details class="support-question">
+
+                <summary>
+                    Will my booking or message be sent?
+                </summary>
+
+                <p>
+                    No. FIVO is currently a website prototype.
+                    Bookings and contact submissions demonstrate
+                    the website functionality without making
+                    real reservations or sending emails.
+                </p>
+
+            </details>
+
+        </div>
+
+    </section>
+
+
+    <!-- CONTACT COMMUNITY SECTION -->
+
+    <section class="support-community">
+
+        <i class="fa-solid fa-people-group"
+           aria-hidden="true"></i>
+
+        <h2>You Belong in Our Community</h2>
+
+        <p>
+            Together, we can create a healthier,
+            happier and more connected community.
+        </p>
+
+        <a href="community.html">
+            Discover Our Community
+        </a>
+
+    </section>
+
+</main>
+
+
+    <!-- FOOTER -->
+
+    <footer>
+
+        <div class="footer-box">
+
+            <div class="footer-about">
+
+                <img src="FIVO Community Wellbeing Logo.png"
+                     alt="FIVO Community Wellbeing Hub Logo">
+
+                <p>
+                    Building a healthier, happier and more
+                    connected community together.
+                </p>
+
+                <div class="social-links">
+
+    <a href="https://www.facebook.com/"
+       aria-label="Facebook">
+        <i class="fa-brands fa-facebook-f" aria-hidden="true"></i>
+    </a>
+
+    <a href="https://www.instagram.com/"
+       aria-label="Instagram">
+        <i class="fa-brands fa-instagram" aria-hidden="true"></i>
+    </a>
+
+    <a href="https://www.linkedin.com/"
+       aria-label="LinkedIn">
+        <i class="fa-brands fa-linkedin-in" aria-hidden="true"></i>
+    </a>
+
+    <a href="https://www.youtube.com/"
+       aria-label="YouTube">
+        <i class="fa-brands fa-youtube" aria-hidden="true"></i>
+    </a>
+
+                </div>
+
+            </div>
+
+            <div class="footer-links">
+
+                <h3>Quick Links</h3>
+
+                <ul>
+            <li><a href="WC.HTML">Home</a></li>
+            <li><a href="services.html">Our Services</a></li>
+            <li><a href="events.html">Upcoming Events</a></li>
+            <li><a href="community.html">Community</a></li>
+            <li><a href="contact.html">Contact Us</a></li>
+            <li><a href="marketplace.html">FIVO Buy N Sell</a></li>
+                </ul>
+
+            </div>
+
+            <div class="footer-services">
+
+                <h3>Our Services</h3>
+
+                <ul>
+                    <li><a href="services.html#mental-health">Mental Health &amp; Wellbeing</a></li>
+                    <li><a href="services.html#fitness">Physical Activities</a></li>
+                    <li><a href="services.html#family">Family Support</a></li>
+                    <li><a href="services.html#social">Social Connection</a></li>
+                </ul>
+
+            </div>
+
+            <div class="footer-contact">
+
+                <h3>Contact Us</h3>
+
+                <p>London, United Kingdom</p>
+
+                <p>Email: info@fivo.example</p>
+
+                <p>Monday - Friday: 9 AM - 6 PM</p>
+
+            </div>
+
+        </div>
+
+        <div class="footer-bottom">
+
+            <p>
+                &copy; 2026 FIVO Community Wellbeing Hub.
+                All rights reserved.
+            </p>
+
+            <a href="privacy.html">Privacy Policy</a>
+            <a href="terms.html">Terms &amp; Conditions</a>
+            <a href="accessibility.html">Accessibility</a>
+
+        </div>
+
+    </footer>
+
+<!-- BACKGROUND MUSIC -->
+
+<audio id="background-music" autoplay loop preload="auto">
+    <source src="./fivo-music.mp3" type="audio/mpeg">
+</audio>
+
+<button id="music-toggle" class="music-toggle"
+        aria-label="Play background music">
+    <i class="fas fa-music"></i>
+</button>
+
+<script src="./script.js"></script>
+
+</body>
+</html>
