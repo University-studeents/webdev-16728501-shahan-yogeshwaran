@@ -1525,6 +1525,18 @@ if (backgroundMusic && musicToggle) {
     backgroundMusic.volume = 0.25;
     backgroundMusic.loop = true;
 
+    backgroundMusic.volume = 0.25;
+backgroundMusic.loop = true;
+
+backgroundMusic.autoplay =
+    localStorage.getItem("fivoMusic") !== "paused";
+
+if (!backgroundMusic.autoplay) {
+
+    backgroundMusic.pause();
+
+}
+
     const savedMusicTime = Number(
         sessionStorage.getItem("fivoMusicTime")
     ) || 0;

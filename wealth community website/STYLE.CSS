@@ -156,7 +156,7 @@ nav a:hover {
 
 /* BUY N SELL BUTTON */
 
-nav a[href="buy-n-sell/index.html"] {
+nav a[href="marketplace.html"] {
     background-color: #B8F2D5;
     color: #142D2A;
     padding: 12px 22px;
@@ -164,7 +164,7 @@ nav a[href="buy-n-sell/index.html"] {
     transition: 0.3s ease;
 }
 
-nav a[href="buy-n-sell/index.html"]:hover {
+nav a[href="marketplace.html"]:hover {
     background-color: #F8FAF9;
     transform: translateY(-3px);
     box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
@@ -1192,7 +1192,7 @@ footer a:hover {
         background-color: #28534B;
     }
 
-    .nav-links a[href="buy-n-sell/index.html"] {
+    .nav-links a[href="marketplace.html"] {
         background-color: #B8F2D5;
         color: #142D2A;
     }
@@ -1452,7 +1452,7 @@ footer a:hover {
     color: #B8F2D5;
 }
 
-.nav-links a[href="buy-n-sell/index.html"] i {
+.nav-links a[href="marketplace.html"] i {
     color: inherit;
 }
 
