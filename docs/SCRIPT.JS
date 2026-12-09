@@ -1957,7 +1957,7 @@ if (chatbotToggle && chatbotWindow && chatbotForm) {
 
             return {
                 message: "FIVO is a community wellbeing website prototype designed to promote healthier lifestyles, social connections and accessible wellbeing activities.",
-                link: "wc.html",
+                link: "index.html",
                 linkText: "Explore FIVO"
             };
 
